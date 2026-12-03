@@ -1,0 +1,16 @@
+## Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+TestResults/
+*.log
+
+## Node / React
+node_modules/
+coverage/
+npm-debug.log*
+
+## Built website (recreated by "npm run build")
+StudentApp.Api/wwwroot/assets/
